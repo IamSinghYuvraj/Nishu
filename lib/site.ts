@@ -149,11 +149,11 @@ export const PRODUCTS: ProductSeo[] = [
   {
     slug: "mineral-water-project",
     name: "Complete Mineral Water Project",
-    heading: "Turnkey Mineral Water & Packaged Drinking Water Plants",
-    title: "Mineral Water Plant Setup | Packaged Drinking Water Plant",
+    heading: "Mineral Water Plant: Turnkey Packaged Drinking Water Projects",
+    title: "Mineral Water Plant Manufacturer | Turnkey Setup Since 1996",
     description:
-      "Quotes that list different machines? Turnkey packaged drinking water plants from RO to filling, built for FSSAI. Trusted by Bisleri, Bailey and Campa.",
-    targetQuery: "packaged drinking water plant manufacturer",
+      "Complete mineral water plants from RO and ozone to filling and lab, 2,000 to 24,000 bottles/hour, built for FSSAI. Trusted by Bisleri, Bailey and Campa.",
+    targetQuery: "mineral water plant",
     image: "/Complete-Mineral-Water-Project(5).webp",
     imageAlt: "Complete mineral water and packaged drinking water plant",
   },
@@ -182,10 +182,10 @@ export const PRODUCTS: ProductSeo[] = [
   {
     slug: "amc-maintenance",
     name: "AMC & Plant Maintenance",
-    heading: "RO Plant AMC & Water Treatment Plant Maintenance",
-    title: "RO Plant AMC & Water Treatment Plant Maintenance Services",
+    heading: "RO Plant Service, AMC & Water Treatment Plant Maintenance",
+    title: "RO Plant Service & AMC in Mumbai, Thane & Vasai-Virar",
     description:
-      "RO output dropping or TDS creeping up? AMC for RO, DM and softening plants: scheduled visits, data-led cleaning, genuine spares. Mumbai, Thane, Vasai.",
+      "RO plant output dropping or TDS creeping up? Service visits, breakdown support and AMC for RO, DM and softening plants in Mumbai, Thane, Vasai and Palghar.",
     targetQuery: "ro plant amc",
     image: "/Ro-img3.jpg",
     imageAlt: "Technician working on site beside an installed industrial RO plant",

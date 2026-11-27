@@ -11,11 +11,11 @@ export const MORE_INDUSTRIES: Industry[] = [
   {
     slug: "residential-societies",
     name: "Housing Societies",
-    heading: "Water Softeners & RO Plants for Housing Societies",
-    title: "Water Softener Plant for Housing Society | Mumbai & Thane",
+    heading: "Water Softener for Housing Societies and Residential Complexes",
+    title: "Water Softener for Housing Society | Mumbai, Thane, Vasai",
     description:
-      "Water softening plants and RO systems for housing societies and residential complexes on borewell or tanker water. Sized per building. Vasai, Mumbai since 1996.",
-    targetQuery: "water softener for society",
+      "White scale on taps, geysers failing early? One water softener plant on the society's supply softens water for every flat. Sized per building, since 1996.",
+    targetQuery: "water softener for housing society",
     cardBlurb:
       "Building-wide softening for hard borewell and tanker water, with RO for drinking water.",
     image: "/residential-societies-industry.jpg",
@@ -746,17 +746,17 @@ export const MORE_INDUSTRIES: Industry[] = [
   {
     slug: "agriculture",
     name: "Agriculture & Agro-processing",
-    heading: "Water Treatment for Agriculture, Hydroponics and Agro-processing",
-    title: "RO Plant for Hydroponics, Agriculture & Agro-processing",
+    heading: "RO Plant for Agriculture, Hydroponics and Agro-processing",
+    title: "RO Plant for Agriculture, Irrigation & Hydroponics",
     description:
-      "RO and softening for hydroponics, nurseries, dairy and agro-processing units: lower TDS irrigation water and clean process water. Mumbai, since 1996.",
-    targetQuery: "ro plant for agriculture and hydroponics",
+      "Salty or high-TDS borewell water? RO plants for agriculture: polyhouse and drip irrigation, hydroponics, nurseries and dairies. Palghar, Nashik, Mumbai.",
+    targetQuery: "ro plant for agriculture",
     cardBlurb:
       "Low-TDS water for hydroponics and nurseries, and clean process water for dairy and agro-processing.",
     image: "/agriculture-industry.jpeg",
     imageAlt: "Tractor working in rows of green crops on a farm",
     intro:
-      "Drip lines and foggers choking with white scale, a nutrient recipe that never behaves the same way twice, leaf tips burning in the polyhouse, a borewell that turns saltier every summer: for growers in Palghar, Dahanu and Nashik, and for dairies and agro-processing units, those are water problems. Most field irrigation does not need treated water, and we will say so. Treatment pays where the water itself limits the result: hydroponic and greenhouse crops fed on a nutrient recipe, nurseries and tissue culture, and agro-processing units such as dairies and food processors whose product touches the water. For those, the feed water has to be known, controlled and consistent, and that is an RO and softening job.",
+      "Drip lines and foggers choking with white scale, a nutrient recipe that never behaves the same way twice, leaf tips burning in the polyhouse, a borewell that turns saltier every summer: for growers in Palghar, Dahanu and Nashik, and for dairies and agro-processing units, those are water problems. Most field irrigation does not need treated water, and we will say so. Treatment pays where the water itself limits the result: hydroponic and greenhouse crops fed on a nutrient recipe, nurseries and tissue culture, and agro-processing units such as dairies and food processors whose product touches the water. For those, the feed water has to be known, controlled and consistent, and that is where an RO plant for agriculture, often with a softener ahead of it, earns its cost.",
     challenges: [
       {
         title: "Salinity and sodium in borewell water",
